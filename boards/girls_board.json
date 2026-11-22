@@ -1,0 +1,239 @@
+{
+  "id": "c84eb357-efde-414b-a456-1a0a04a7fae3",
+  "name": "Girls Board",
+  "rounds": [
+    {
+      "id": "ded02716-db66-4163-bcb3-755ecfed8d3e",
+      "name": "Jeopardy!",
+      "categories": [
+        {
+          "id": "9e953648-ce97-482e-8e27-a5e42af5867f",
+          "name": "common bonds",
+          "questions": [
+            {
+              "id": "1a9c9536-05c2-4e7a-8e64-c6f9eec6f0e9",
+              "value": 200,
+              "clue": "A maple tree, a Wells Fargo, and the U.S. government",
+              "response": "Things that have branches"
+            },
+            {
+              "id": "bc1b7297-c1cd-4b89-a11e-dd8eb911364e",
+              "value": 400,
+              "clue": "A hurricane, a sewing needle, and your head",
+              "response": "Things with eyes"
+            },
+            {
+              "id": "b5db1fb9-ce68-4728-9271-c3b5f90cd601",
+              "value": 600,
+              "clue": "A deck of cards, baseball stadiums, engagement rings",
+              "response": "Things with diamonds"
+            },
+            {
+              "id": "08a4649a-1fad-4245-b896-06c61fe0ec40",
+              "value": 800,
+              "clue": "A musician, a fisherman, a boxer",
+              "response": "People who use hooks"
+            },
+            {
+              "id": "a8f78346-30f9-458d-a38d-0c8c77d066ec",
+              "value": 1000,
+              "clue": "Bad habits, footballs, buckets",
+              "response": "Things people kick"
+            }
+          ]
+        },
+        {
+          "id": "0d1699ed-986e-418b-99f4-b68450be3b04",
+          "name": "reality check",
+          "questions": [
+            {
+              "id": "0a1d238f-0b63-4efc-b183-b9345fc70576",
+              "value": 200,
+              "clue": "",
+              "response": ""
+            },
+            {
+              "id": "6e20c0c1-d98f-44f5-aa2e-3285bc5ca339",
+              "value": 400,
+              "clue": "",
+              "response": ""
+            },
+            {
+              "id": "b5f0b123-e324-4cb7-acf1-dcb1bf4afa3e",
+              "value": 600,
+              "clue": "",
+              "response": ""
+            },
+            {
+              "id": "9f334629-b910-4949-a10f-c958f25f5702",
+              "value": 800,
+              "clue": "",
+              "response": ""
+            },
+            {
+              "id": "298add71-84de-4c67-a740-005feed5bf3d",
+              "value": 1000,
+              "clue": "",
+              "response": ""
+            }
+          ]
+        },
+        {
+          "id": "e8a01dd8-dbcf-44cb-9de2-f791d9981a94",
+          "name": "engineering a guess",
+          "questions": [
+            {
+              "id": "3b945770-97c7-4720-8d21-2a8f1c5ccb6f",
+              "value": 200,
+              "clue": "Multiplying mass by acceleration gives you this vector quantity",
+              "response": "Force"
+            },
+            {
+              "id": "778d0a40-64d9-46b7-9edf-2aa85c2ecce4",
+              "value": 400,
+              "clue": "The branch of mechanics studies bodies at rest or in equilibrium under applied forces",
+              "response": "Statics"
+            },
+            {
+              "id": "c372dd43-7f1a-430f-8f10-e5489826bc16",
+              "value": 600,
+              "clue": "An engineer's favorite excuse, this word describes how much variation is permitted in a manufactured dimension.",
+              "response": "Tolerance"
+            },
+            {
+              "id": "753a201f-84f8-42ca-be95-3d74da79f08f",
+              "value": 800,
+              "clue": "This quantity is the product of force and the perpendicular distance from a pivot point to the force's line of action",
+              "response": "Torque/Moment"
+            },
+            {
+              "id": "9d2779c4-2a4b-406c-ad3e-50b94cd58410",
+              "value": 1000,
+              "clue": "This term describes the permanent deformation of a material after the applied stress exceeds its elastic limit",
+              "response": "Plastic Deformation"
+            }
+          ]
+        },
+        {
+          "id": "8302ab10-63a4-48ab-a036-5122d73f0cc3",
+          "name": "food for thought",
+          "questions": [
+            {
+              "id": "d0dad048-9929-4b2e-bcb4-f90a8dfc7531",
+              "value": 200,
+              "clue": "Holy guacamole! You won't get very far making into dipping without this green fruit",
+              "response": "Avocado"
+            },
+            {
+              "id": "66678467-99dc-4d5f-a5c4-1fc91a3d9dc9",
+              "value": 400,
+              "clue": "Worth its weight in gold - or at least a pretty penny - this crimson spice is harvested from the stigmas of crocus flowers",
+              "response": "Saffron"
+            },
+            {
+              "id": "732fd066-1528-4f80-92af-1f24b1c5310d",
+              "value": 600,
+              "clue": "If your mouth is on fire after eating a jalapeno, blame this chemical compound, not the chef",
+              "response": "Capsaicin"
+            },
+            {
+              "id": "3f47f073-8449-4a66-ae79-f515d5eb0988",
+              "value": 800,
+              "clue": "French for \"under vacuum,\" this cooking technique uses sealed bags and precisely controlled water temperatures",
+              "response": "Sous Vide"
+            },
+            {
+              "id": "b1d80005-3098-49ea-b5f1-b709dcdcd229",
+              "value": 1000,
+              "clue": "This Italian cheese gets its name from the word for \"sheep\" whose milk is traditionally used to make it",
+              "response": "Pecorino"
+            }
+          ]
+        },
+        {
+          "id": "8911aec4-f93f-47f1-b43e-be618f09acb5",
+          "name": "famous last words",
+          "questions": [
+            {
+              "id": "fc036a6b-9abc-4a68-b3ad-a30a0e5e4d2b",
+              "value": 200,
+              "clue": "\"Et tu, Brute?\" are the famous last words of this Roman dictator - at least according to Shakespeare",
+              "response": "Julius Caesar"
+            },
+            {
+              "id": "62812a14-814c-474e-a4ca-1f9184f56091",
+              "value": 400,
+              "clue": "\"I am ready to meet my Maker. Whether my Maker is prepared for the great ordeal of meeting me is another matter\" is a quip attributed to this British wartime minister",
+              "response": "Winston Churchill"
+            },
+            {
+              "id": "e05cf827-fa6d-4d4b-919d-346ac96ef6c3",
+              "value": 600,
+              "clue": "As flames engulfed her in 1431, this teenage French heroine reportedly cried out \"Jesus!\" in her final breathe",
+              "response": "Joan of Arc"
+            },
+            {
+              "id": "577bbe42-ba65-4df2-867f-c7b14ef16ecf",
+              "value": 800,
+              "clue": "\"I only regret that I have but one life to lose for my country\" was spoken before execution by this American Revolutionary War spy",
+              "response": "Nathan Hale"
+            },
+            {
+              "id": "6e979cec-1be6-45df-b914-75c5a31ef9c6",
+              "value": 1000,
+              "clue": "\"Either that wallpaper goes, or I do\" is the famously attributed deathbed quip of this Irish playwright, whose works include The Picture of Dorian Gray",
+              "response": "Oscar Wilde"
+            }
+          ]
+        },
+        {
+          "id": "66af0467-528c-4903-b0fa-3b7f36c1dc86",
+          "name": "natural selection",
+          "questions": [
+            {
+              "id": "5a5fde03-cb7e-4154-b8d3-fb381d18ab1c",
+              "value": 200,
+              "clue": "Despite having three hearts and blue blood, this sea creature is best known for its intelligence and ability to camouflage itself",
+              "response": "Ocotopus"
+            },
+            {
+              "id": "69a8b629-5f1c-4c98-b50b-9b557a8b023f",
+              "value": 400,
+              "clue": "This process allows some animals to regrow lost body parts, such as a salamander replacing a severed limb.",
+              "response": "Regeneration"
+            },
+            {
+              "id": "240f5c97-424b-4174-a092-8e15c5a2c2a1",
+              "value": 600,
+              "clue": "Males of these mammals engage in bouts called necking to establish a social hierarchy",
+              "response": "Giraffes"
+            },
+            {
+              "id": "14391549-2308-46ad-bd48-a67be090a7e2",
+              "value": 800,
+              "clue": "The long call used by the males of this species of ape native to Sumatra and Borneo can be heard over a mile away",
+              "response": "Orangutang"
+            },
+            {
+              "id": "8b30c6f6-1904-4ca5-be72-0092243ee397",
+              "value": 1000,
+              "clue": "",
+              "response": "Batesian mimicry",
+              "mediaType": "image",
+              "mediaUrl": "/media/ce960f3b-4cfc-4e78-9edb-513b9e887002.webp"
+            }
+          ]
+        }
+      ],
+      "pointValues": [
+        200,
+        400,
+        600,
+        800,
+        1000
+      ]
+    }
+  ],
+  "createdAt": "2026-11-22T16:37:58.646Z",
+  "updatedAt": "2026-11-22T17:00:43.852Z"
+}

@@ -189,7 +189,7 @@ export default function BoardView() {
 
           {/* Media */}
           {showQuestion.mediaType === 'image' && showQuestion.mediaUrl && (
-            <img src={showQuestion.mediaUrl} alt="clue" className="max-h-64 max-w-full object-contain mb-6 rounded" />
+            <img src={showQuestion.mediaUrl} alt="clue" className="min-h-0 w-full flex-1 object-contain rounded" />
           )}
           {showQuestion.mediaType === 'video' && showQuestion.mediaUrl && (
             <video src={showQuestion.mediaUrl} autoPlay controls className="max-h-64 max-w-2xl mb-6 rounded w-full" />
